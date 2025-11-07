@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  youtube-shorts-generator:
+    build: .
+    container_name: youtube-shorts-generator
+    volumes:
+      # データを永続化
+      - ./data:/app/data
+      - ./config:/app/config
+      - ./.env:/app/.env
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    command: python src/main.py --test
+    stdin_open: true
+    tty: true

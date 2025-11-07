@@ -1,0 +1,63 @@
+# YouTube Shorts 自動生成システム設定
+
+# 動画設定
+video:
+  resolution: [1080, 1920]  # 縦型動画 (9:16)
+  fps: 30
+  duration_min: 30  # 最小秒数
+  duration_max: 60  # 最大秒数
+  background_color: [30, 30, 40]  # RGB
+
+# 字幕設定
+subtitles:
+  font_size: 80
+  font_color: [255, 255, 255]  # 白
+  stroke_color: [0, 0, 0]  # 黒
+  stroke_width: 3
+  position: center  # top, center, bottom
+  max_chars_per_line: 20
+
+# 音声設定
+tts:
+  engine: gtts  # gtts or openai
+  language: ja
+  speed: 1.0
+
+# コンテンツ生成設定
+content:
+  default_genre: trivia  # trivia, lifehack, history, english, business
+  script_length: medium  # short (20-30s), medium (40-50s), long (50-60s)
+
+# YouTube設定
+youtube:
+  default_category: 27  # Education
+  default_privacy: public  # public, unlisted, private
+  upload_time: "10:00"  # 投稿時刻 (JST)
+  tags:
+    - ショート
+    - 雑学
+    - 豆知識
+    - 面白い
+    - 勉強になる
+
+# スケジュール設定
+schedule:
+  auto_mode: false
+  videos_per_day: 3
+  times:  # 投稿時刻（複数指定可能）
+    - "08:00"
+    - "12:00"
+    - "18:00"
+
+# API設定（環境変数で上書き可能）
+api:
+  anthropic_api_key: ${ANTHROPIC_API_KEY}
+  youtube_client_secrets: config/client_secrets.json
+
+# データディレクトリ
+paths:
+  scripts: data/scripts
+  audio: data/audio
+  videos: data/videos
+  images: data/images
+  thumbnails: data/thumbnails

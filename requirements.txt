@@ -1,0 +1,26 @@
+# Core dependencies
+anthropic>=0.18.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# Text-to-Speech
+gtts>=2.5.0
+pydub>=0.25.1
+
+# Video generation
+moviepy>=1.0.3
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# YouTube API
+google-api-python-client>=2.108.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.66.0
+schedule>=1.2.0
+
+# Optional: Better TTS (if budget allows)
+# openai>=1.0.0  # For OpenAI TTS (better quality but costs money)

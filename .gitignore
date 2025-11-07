@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 環境変数
+.env
+.env.local
+
+# データファイル
+data/scripts/*.json
+data/audio/*.mp3
+data/videos/*.mp4
+data/images/*
+data/thumbnails/*.jpg
+!data/images/.gitkeep
+!data/scripts/.gitkeep
+!data/audio/.gitkeep
+!data/videos/.gitkeep
+!data/thumbnails/.gitkeep
+
+# YouTube API認証
+config/client_secrets.json
+config/youtube_credentials.pickle
+*.pickle
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ログ
+*.log
+
+# 一時ファイル
+temp-audio.m4a
+tmp/
